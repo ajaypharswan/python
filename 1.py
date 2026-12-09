@@ -30,4 +30,11 @@ city = input("What's name of the city you grew up in?\n")
 pet = input("What's your pet's name?\n")
 print("Your band name could be " + city + " " + pet)
 print("Thank you for using the Band Name Generator. Have a great day!")
-print("This is the end of the program." + name + " Goodbye!") 
+print("This is the end of the program." + name + " Goodbye!")
+#1 Code basic print fn
+print("welocome") # print inside it a string
+#2 concatination of string 
+print("My name is Ajay" + " I am a Btech CSE Graduate Student")
+#3 input function
+print("My age is", input('What is your age?'), "year") #i can do same thing by concationation
+#end
