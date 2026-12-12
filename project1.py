@@ -1,5 +1,7 @@
+print("all the resources and code basics taken from the official python doc. website.\n")
+print("website is : docs.python.org")
 #1 Code basic print fn
-print("welocome \n") # print inside it a string
+print("welocome on PYTHON code for root\n") # print inside it a string
 #rule 1 -- you can't add space before print any statement it give you error.
 #2 concatination of string or string manipulation
 print("STRING MANIPULATION")
