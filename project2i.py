@@ -31,3 +31,13 @@ print(message)
 print("PROJECT 03")
 print("TIP CALCI FOR HOTEL \n")
 print("")
+bill = float(input("what is your total bill? \n"))
+tip = float(input("what percentage tip would you like to give? 10, 12, or 15? \n"))
+people = int(input("how many people to split the bill? \n"))
+tip_amount = bill * (tip / 100)
+total_amount = bill + tip_amount
+amount_per_person = total_amount / people
+print(f"each person should pay: ${amount_per_person:.2f}")
+print("Thank you for using the tip calculator. Have a great day!")
+print("This is the end of the program. Goodbye ")
+print("source: github.com/ajaypharswan")
