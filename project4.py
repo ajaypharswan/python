@@ -52,11 +52,41 @@ print(f"Lottery numbers: {lottery_numbers}")
 # some more advance concept we have to know about random module in python 
 print("Beyond basic number generation, reproducibility with seeds, weighted " \
 "probability, and cryptographic security are the essential randomization concepts to know in Python.")
+#1
 print("Reproducibility (random.seed())")
 #starting or initial value is called seed
 import random
-
 random.seed(42)  # Lock the starting point
 print(random.randint(1, 100))  # Always outputs 82
 print(random.randint(1, 100))  # Always outputs 15
 
+#2
+print("2. Weighted Randomness (random.choices())")
+import random
+
+loot = ["Common Sword", "Rare Shield", "Legendary Dragon Armor"]
+# 70% chance for Common, 25% for Rare, 5% for Legendary
+drop = random.choices(loot, weights=[70, 25, 5], k=1)
+print(f"You found: {drop[0]}")
+
+#3
+print("Step-Based Ranges (random.randrange())")
+import random
+
+#Pick a random even number between 0 and 10 (10 is excluded)
+even_num = random.randrange(0, 10, 2)
+print(f"Random even number: {even_num}")
+
+#4
+print("Statistical Distributions")
+import random
+# Simulate human heights centered around 170cm with a 10cm spread
+height = random.gauss(170, 10)
+print(f"Simulated height: {height:.1f} cm")
+
+#5
+print("Security vs. Simulation (secrets module)")
+import secrets
+# Generate a secure 6-digit OTP or URL token
+secure_token = secrets.token_hex(8)
+print(f"Secure token: {secure_token}")
